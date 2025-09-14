@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">FirstAppXML</string>
+    <string name="valbtsend">SEND</string>
+    <string name="valbtback">BACK
+    </string>
+</resources>
